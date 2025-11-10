@@ -1,0 +1,30 @@
+{
+    "Poisonous Forest": {
+        "requirements": {
+            "Antidote": 1,
+            "Lightning Potion": 1
+        },
+        "rewards": {
+            "Magical Herb": 1
+        },
+        "success": "Ok, you made it through the forest with your antidote!"
+    },
+    "Great Canyon": {
+        "requirements": {
+            "Jump Potion": 1
+        },
+        "rewards": {
+            "Red Sand": 1
+        },
+      "success": "Hey, you made it across the canyon using your jump potion!"
+    },
+    "Raging Fire": {
+        "requirements": {
+            "Fire Resistance Potion": 1
+        },
+        "rewards": {
+            "Mystic Ash": 1
+        },
+      "success": "Whoah, you made it through the fire using your fire resistance potion!"
+    }
+}
